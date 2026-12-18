@@ -99,7 +99,7 @@ bogor-climate-analysis/
 ## Setup & Reproducibility
 
 ### Prerequisites
-* Python 3.10+
+* Python 3.13+ (with `pip` and `venv`)
 * Git
 
 ### Step-by-Step Execution
