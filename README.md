@@ -1,7 +1,7 @@
 # Bogor (Citeko Station) Monthly Climate Analysis: Dec 2024 – Nov 2026
 
-![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
-![Pandas](https://img.shields.io/badge/Pandas-2.x-150458.svg)
+![Python](https://img.shields.io/badge/Python-3.13+-blue.svg)
+![Pandas](https://img.shields.io/badge/Pandas-3.1+-150458.svg)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualizations-11557c.svg)
 
 ## Overview
