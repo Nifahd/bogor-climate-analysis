@@ -101,6 +101,7 @@ bogor-climate-analysis/
 ### Prerequisites
 * Python 3.13+ (with `pip` and `venv`)
 * Git
+* Jupyter or VS Code (optional, to run the notebook)
 
 ### Step-by-Step Execution
 1. **Clone the repository:**
